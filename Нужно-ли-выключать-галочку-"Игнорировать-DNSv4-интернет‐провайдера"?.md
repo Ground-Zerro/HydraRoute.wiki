@@ -7,7 +7,7 @@
 Настройки DNS в роутере можно оставить, можно удалять/добавлять/изменять DNS серверы в них - они не используются.
 
 ### Подробнее
-В AdGuardHome после установки включено 6 зашифрованный [DNS-over-TLS](https://en.wikipedia.org/wiki/DNS_over_TLS) серверов, работающих в режиме распределения нагрузки:
+В AdGuardHome после установки включено 6 зашифрованных [DNS-over-TLS](https://en.wikipedia.org/wiki/DNS_over_TLS) серверов, работающих в режиме распределения нагрузки:
 * dns.google
 * one.one.one.one
 * p0.freedns.controld.com
